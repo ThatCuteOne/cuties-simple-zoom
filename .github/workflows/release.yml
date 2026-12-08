@@ -75,7 +75,7 @@ jobs:
            rm -rf modman
            git pull origin master
            git switch master
-           modman manifest release $(git describe --tags) 26.3
+           modman manifest release $(git describe --tags) 26.4
            
            git config user.name "github-actions[bot]"
            git config user.email "github-actions[bot]@users.noreply.github.com"
