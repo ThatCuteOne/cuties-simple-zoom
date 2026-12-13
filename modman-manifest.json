@@ -20,6 +20,16 @@
       "depends_on": [
         "9s6osm5g"
       ]
+    },
+    {
+      "timestamp": "2026-12-13T14:38:53.765431722Z",
+      "game_versions": [
+        "26.4"
+      ],
+      "version_name": "v1.0.3-mc26.4",
+      "depends_on": [
+        "9s6osm5g"
+      ]
     }
   ]
 }
