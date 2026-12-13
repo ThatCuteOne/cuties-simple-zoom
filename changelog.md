@@ -1,1 +1,2 @@
-fix missing translation keys
+- fix missing translation keys
+- update to 26.4
